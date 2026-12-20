@@ -1,0 +1,14 @@
+{
+  "unique_records": 240,
+  "settled_volume_inr": 2171981.86,
+  "latest_run": {
+    "id": 2,
+    "source": "payments.csv",
+    "sha256": "23a3916c3b1ccef11335b2a73bff1c4d930bcd7aeee0d0fa460afdb79c04ebc1",
+    "run_at": "2026-12-20T07:52:28.382630+00:00",
+    "input_count": 246,
+    "inserted": 0,
+    "duplicates": 242,
+    "rejected": 4
+  }
+}

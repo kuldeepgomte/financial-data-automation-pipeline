@@ -1,0 +1,9 @@
+run_id,row_number,transaction_id,reason
+1,244,SYN-0003,Conflicting transaction ID
+1,245,SYN-0241,Invalid amount; use positive INR with ≤2 decimals
+1,246,SYN-0242,Invalid booking date
+1,247,SYN-0243,Currency must be INR
+2,244,SYN-0003,Conflicting transaction ID
+2,245,SYN-0241,Invalid amount; use positive INR with ≤2 decimals
+2,246,SYN-0242,Invalid booking date
+2,247,SYN-0243,Currency must be INR
